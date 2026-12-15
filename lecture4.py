@@ -18,4 +18,13 @@
 
 # print(greater,number1)
 
+# gen = input("enter your gender please here!")
+
+# if gen == "M" or gen == "m":
+#     print("wellcome sir ")
+# elif gen == "F" or gen == "f":
+#     print("wellcome madam")
+# else:
+#     print("now are you consider as a transgender!")
+
 
